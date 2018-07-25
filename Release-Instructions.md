@@ -1,13 +1,9 @@
 ## Release Version and Changelog
-**Please use the [release script](https://github.com/cyberark/conjur/blob/master/release) for this step.**
+Perform the following steps WITHOUT committing changes. Changes will be committed when the `release` script is run.
 
-Update the changelog by adding the version to the unreleased changes section, and bump the version file. E.g.: https://github.com/cyberark/conjur/commit/6b618ff2707ba2269676ebe77fbb62e32d872f9b
-
-Commit your changes with `git commit -am "v[version]"`.
-
-Tag the release with `git tag -a v[version] -m "v[version] release"`.
-
-Push with `git push --follow-tags`.
+1. Update `CHANGELOG.md`, moving all unreleased changes under an appropriate version heading.
+2. Update `VERSION` with the new version.
+3. Run `./release` - Creates and pushes a version tag based on the `VERSION` file contents.
 
 ## Github Release
 
