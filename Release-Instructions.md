@@ -21,9 +21,13 @@ Post an announcement to #conjur-announce in the following format:
 Version v[version] of Conjur OSS has been released.
 Get it with: docker pull cyberark/conjur:[version]
 AMI IDs:
+```
 * ...
+```
 Changes:
+```
 * ...
+```
 ````
 
 ## Locations
