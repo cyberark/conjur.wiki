@@ -11,7 +11,7 @@ Draft a new release at https://github.com/cyberark/conjur/releases/new. Use the 
 
 ## Publishing AMIs
 
-Run the AMI builder at https://jenkins.conjur.net/job/cyberark--conjur-aws/job/master/. Find the artifacts `us-east-1.yml` and `copied-amis.json` to collect the AMI IDs for various regions.
+Run the [AMI builder](https://jenkins.conjur.net/job/cyberark--conjur-aws/job/master/build) Jenkins job with `v#.#.#` as the `CONJUR_VERSION` parameter. Find the artifacts `us-east-1.yml` and `copied-amis.json` to collect the AMI IDs for various regions.
 
 ## Announcement
 
