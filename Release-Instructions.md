@@ -30,6 +30,9 @@ Changes:
 ```
 ````
 
+## Update the Marketplace
+TBA: See Gary or Matt
+
 ## Locations
 The image can be found at:
 * Quay: https://quay.io/repository/cyberark/conjur
