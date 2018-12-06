@@ -1,7 +1,7 @@
 ## Release Version and Changelog
 Perform the following steps WITHOUT committing changes. Changes will be committed when the `release` script is run.
 
-1. Update `CHANGELOG.md`, moving all unreleased changes under an appropriate version heading.
+1. Update `CHANGELOG.md`, moving all unreleased changes under an appropriate version heading. Make sure to update the diffs at the bottom of the file as well.
 2. Update `VERSION` with the new version.
 3. Run `./release` - Creates and pushes a version tag based on the `VERSION` file contents.
 
