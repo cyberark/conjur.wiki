@@ -37,8 +37,7 @@ TBA: See Gary or Matt
 The image can be found at:
 * Quay: https://quay.io/repository/cyberark/conjur
 * Docker Hub: https://hub.docker.com/r/cyberark/conjur/
-* Internal registry: http://registry2.itci.conjur.net:8080/repository/conjur?tagsPerPage=all
-* Artifactory: debian-private/conjur-possum
+
 
 ## TODO
 
